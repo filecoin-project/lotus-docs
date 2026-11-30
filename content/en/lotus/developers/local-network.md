@@ -147,6 +147,8 @@ Filecoin local networks use slightly different binaries than those used in the F
     2021-02-23T10:59:36.937-0500    INFO    preseal seed/seed.go:232        Writing preseal manifest to /home/user/.genesis-sectors/pre-seal-t01000.json
     ```
 
+    The local network build from `make 2k` uses testnet addresses, so the pre-seal manifest for miner `t01000` is named `pre-seal-t01000.json`. If the output shows `pre-seal-f01000.json`, check that you are running the `./lotus-seed` binary from the `make 2k` build before continuing.
+
 1. Create the genesis block:
 
     ```shell
