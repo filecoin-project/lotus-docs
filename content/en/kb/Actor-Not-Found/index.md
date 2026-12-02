@@ -15,7 +15,7 @@ areas: ["sealing", "Lotus Worker", "Lotus Miner"]
 
 ## Problem
 
-Attempting to [create a deal](https://lotus.filecoin.io/tutorials/lotus/store-and-retrieve/store-data)) results in the following error.
+Attempting to [create a legacy storage deal](https://github.com/filecoin-project/lotus-docs/blob/e49813b1077caf325fc68373d4e5297791380b57/content/en/tutorials/lotus/store-and-retrieve/store-data/index.md#create-a-deal) results in the following error.
 
 ```json
 "ERROR: resolve address f1qim...jjy: actor not found"
