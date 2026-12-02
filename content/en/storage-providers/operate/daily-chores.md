@@ -141,6 +141,16 @@ Renewing 2 sectors:
 
 Please note that the command has to be executed with the `--really-do-it` flag to actually send the message. It's good practice to check that the output is what the user expected before adding the flag.
 
+## Unseal a sector
+
+To prepare an unsealed copy for retrieval, run the following command with your sector number in place of `2585`.
+
+```shell
+lotus-miner sectors unseal 2585
+```
+
+Unsealing runs in the background. Use `lotus-miner storage find 2585` to check for the unsealed copy. Check the Lotus Miner logs if the copy does not appear.
+
 ## Compacting partitions
 
 Expired, removed and terminated sectors will be listed in your proving partition until you compact your partitions. To clean up a partition in a deadline we can use the `lotus-miner sectors compact-partitions` command. The network enforces a security measure that disallows compacting a partition in a deadline until 1800 epochs (15 hours) have passed. This is to enforce that compacting a deadline cannot be used to prevent invalid posts from being disputed.
