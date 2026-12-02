@@ -140,6 +140,15 @@ Because of the novel architecture of the M1-based Mac computers, some specific e
 
 You've got the Lotus executables ready to go, and you have access to a Lotus full-node. All that's left is connecting your Lotus lite-node to the full-node!
 
+If Lotus refuses to start because `EnableSplitstore` is unset, add the following setting to the lite node's `config.toml`. If you start the daemon with `--config`, edit the file passed to that flag instead.
+
+```toml
+[Chainstore]
+  EnableSplitstore = false
+```
+
+The lite node uses the full node for chain data, so it can run without a local SplitStore.
+
 1. On the lite-node, create an environment variable called `FULLNODE_API_INFO` and give it the following value while calling `lotus daemon --lite`. Make sure to replace `API_TOKEN` with the token you got from the full-node and `YOUR_FULL_NODE_IP_ADDRESS` with the IP address of your full-node:
 
     ```shell with-output
