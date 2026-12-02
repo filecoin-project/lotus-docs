@@ -595,7 +595,7 @@ Let us dive in!
     t032368: min:256 B max:32 GiB price:0.0000000005 FIL/GiB/Epoch verifiedPrice:0.00000000005 FIL/GiB/Epoch ping:294.554013ms
     ```
 
-    As a side note; if you were working on Filecoin Mainnet, you could use the [Filecoin Plus](https://lotus.filecoin.io/tutorials/store-and-retrieve/store-data/#find-a-storage-provider-via-filecoin-plus) program to find storage providers offering free storage for verified clients:
+    For verified storage deals on Filecoin Mainnet, see the [Filecoin Plus program](https://fil.org/filecoin-plus).
 
 1. Pick a storage provider ID from the `list-asks` response and add it into the following code. Replace `t00001` with the storage provider ID you picked:
 
@@ -646,7 +646,7 @@ Let us dive in!
     }
     ```
 
-By this step, you have made a storage deal with a storage provider successfully. The Lotus node will start processing the data and sending it to the storage provider. Your storage deal will need to go through many sub-processes to be finalized on-chain. See the [Deal states](https://lotus.filecoin.io/tutorials/lotus/store-and-retrieve/store-data/#deal-states) table for more details.
+By this step, you have made a storage deal with a storage provider successfully. The Lotus node will start processing the data and sending it to the storage provider. Your storage deal will need to go through many sub-processes to be finalized on-chain. See the [legacy deal states](https://github.com/filecoin-project/lotus-docs/blob/e49813b1077caf325fc68373d4e5297791380b57/content/en/tutorials/lotus/store-and-retrieve/store-data/index.md#deal-states) table for more details.
 
 You can check the status of your storage deal via the Lotus command line using its CID.
 
